@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f2f4f7;
+}
+.controls {
+  margin-bottom: 12px;
+}
+select, button {
+  padding: 6px 12px;
+  font-size: 16px;
+}
+canvas {
+  background: #ffffff;
+  border: 2px solid #333;
+  cursor: crosshair;
+}
