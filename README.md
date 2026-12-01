@@ -18,6 +18,7 @@ Use strokeRect() for a rectangle.
 Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
